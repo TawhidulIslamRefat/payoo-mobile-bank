@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Payoo Mobile App</title>
+    <!-- daisy ul cdn -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <!-- tailwind cdn -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- google font cdn -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- local css file -->
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body
+    class="bg-[#F4F5F7] h-[100vh] flex flex-col justify-center items-center"
+  >
+    <div
+      class="h-[150px] w-[300px] bg-[url(./assets/bg.png)] bg-cover flex justify-center items-center"
+    >
+      <img src="./assets/Group.png" alt="" />
+    </div>
+    <form action="" class="shadow-2xl p-[32px] w-[350px] rounded-[24px]">
+      <div>
+        <label for="" class="font-bold mt-[12px]">Mobile Number</label><br />
+        <input
+          type="text"
+          id="mobile-number"
+          placeholder="Enter your name"
+          class="input bg-[#F4F5F7] mt-[12px] rounded-[32px] outfit-font"
+        />
+      </div>
+      <div class="mt-[12px]">
+        <label for="" class="font-bold">4 Digit Pin</label><br />
+        <input
+          type="text"
+          id="pin-number"
+          placeholder="Enter 4 digit pin"
+          class="input bg-[#F4F5F7] mt-[12px] rounded-[32px] outfit-font"
+        />
+      </div>
+      <button
+        id="click button"
+        class="btn bg-[#0874F2] mt-[12px] w-full rounded-[32px] text-white font-bold"
+      >
+        Login
+      </button>
+    </form>
+
+    <script src="./js/ined.js"></script>
+  </body>
+</html>
